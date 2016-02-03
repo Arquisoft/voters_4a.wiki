@@ -2,9 +2,9 @@
 
 ## Lista de asistentes
 
-Lucas García
-Victor Castaño
-Adrián Jiménez
+* Lucas García
+* Victor Castaño
+* Adrián Jiménez
 
 ## Acuerdos adoptados
 ...
